@@ -1,0 +1,5 @@
+{
+  "LY_API_KEY": "",
+  "BASE_URL": "https://service.lingyishuke.com",
+  "_note": "LY_API_KEY 到授权页获取后填这里，或用环境变量覆盖，切勿提交到公开仓库。BASE_URL 已指向生产环境，一般不用改。"
+}
